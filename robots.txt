@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://omotesando-gan.jp/sitemap.xml
